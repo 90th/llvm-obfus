@@ -4,6 +4,10 @@
 [![LLVM](https://img.shields.io/badge/LLVM-21%2B-262D3A?logo=llvm&logoColor=white)](docs/building.md)
 [![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus&logoColor=white)](docs/building.md)
 
+> [!WARNING]
+> **I no longer maintain this project.** I might pick it up again someday.
+
+
 `llvm-obfus` is an out-of-tree LLVM pass plugin that obfuscates and virtualizes selected functions.
 Configure protection with YAML or source annotations. Use `obf-safe-pipeline` to run the combined pipeline.
 
